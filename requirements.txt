@@ -1,0 +1,7 @@
+langchain
+langchain-openai
+langchain-community
+langchain-text-splitters
+python-dotenv
+PyPDF2
+faiss-cpu
